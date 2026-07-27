@@ -28,6 +28,12 @@ Building clean tools for communities, hosting businesses and small teams:
 - support automation
 - deployment and server tooling
 
+## Selected projects
+
+- [community-platform-api](https://github.com/Afterhoursmc-gg/community-platform-api) - member profiles, roles and announcements for communities.
+- [support-ticket-api](https://github.com/Afterhoursmc-gg/support-ticket-api) - ticket queues, staff notes and status workflows.
+- [client-workflow-api](https://github.com/Afterhoursmc-gg/client-workflow-api) - projects, milestones and invoice tracking for client work.
+
 ## Contact
 
 Discord: H0RII
